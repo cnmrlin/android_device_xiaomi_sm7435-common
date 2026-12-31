@@ -1,0 +1,28 @@
+# Audio
+type vendor_sysfs_audio_pa, fs_type, sysfs_type;
+
+# Battery
+type vendor_sysfs_qcom_battery, fs_type, sysfs_type;
+
+# Display
+type vendor_sysfs_displayfeature, fs_type, sysfs_type;
+
+# Fingerprint
+type vendor_sysfs_fpc_attr, fs_type, sysfs_type;
+
+# Mac Address
+type vendor_mac_vendor_data_file, data_file_type, file_type, mlstrustedobject;
+
+# Memory
+type vendor_sysfs_mm_swap, fs_type, sysfs_type;
+
+# Proximity
+type proc_tp_gesture, fs_type, proc_type;
+type proc_tp_virtual_proximity, fs_type, proc_type;
+type vendor_sysfs_palm_sensor, fs_type, sysfs_type;
+
+# Thermal
+type thermal_data_file, data_file_type, file_type;
+
+# WLAN
+type vendor_sysfs_wlan_info, fs_type, sysfs_type;

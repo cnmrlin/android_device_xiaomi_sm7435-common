@@ -1,0 +1,1 @@
+allow vendor_wcnss_service vendor_sysfs_wlan_info:file r_file_perms;

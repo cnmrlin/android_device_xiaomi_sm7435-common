@@ -1,0 +1,24 @@
+# Audio
+genfscon sysfs /android_audio/audio_pa                 u:object_r:vendor_sysfs_audio_pa:s0
+
+# Camera
+genfscon sysfs /devices/virtual/qvga/qvga/cam_name     u:object_r:vendor_sysfs_camera:s0
+
+# Memory
+genfscon sysfs /kernel/mm/swap/vma_ra_enabled          u:object_r:vendor_sysfs_mm_swap:s0
+
+# Proximity
+genfscon proc /tp_gesture                              u:object_r:proc_tp_gesture:s0
+genfscon proc /tp_proximity_data                       u:object_r:proc_tp_virtual_proximity:s0
+genfscon proc /tp_proximity_switch                     u:object_r:proc_tp_virtual_proximity:s0
+genfscon sysfs /devices/virtual/touch/touch_dev/palm_sensor u:object_r:vendor_sysfs_palm_sensor:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/9c0000.qcom,qupv3_0_geni_se/984000.spi/spi_master/spi0/spi0.0/wakeup u:object_r:sysfs_wakeup:s0
+
+# WLAN
+genfscon sysfs /devices/platform/soc/22800000.qcom,icnss/wlan_bdf    u:object_r:vendor_sysfs_wlan_info:s0
+genfscon sysfs /devices/platform/soc/22800000.qcom,icnss/wlan_chip   u:object_r:vendor_sysfs_wlan_info:s0
+genfscon sysfs /devices/platform/soc/22800000.qcom,icnss/wlan_family u:object_r:vendor_sysfs_wlan_info:s0

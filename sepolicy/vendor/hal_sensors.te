@@ -1,0 +1,2 @@
+allow hal_sensors_default vendor_sysfs_palm_sensor:file rw_file_perms;
+allow vendor_sensors proc_tp_virtual_proximity:file { getattr open read write };
